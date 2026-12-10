@@ -4,7 +4,10 @@
 
 ## I am a Systems Engineer/Tech Lead for web based applications
 
-### What I'm working on
+### About Me
+I'm a Systems Engineer and Tech Lead focused on enterprise web-based applications, systems integration, & engineering processes.
+I enjoy understanding how systems work together, improving development workflows, and building
+### Homelab & Personal Projects
 Outside my professional system engineering work, I enjoy building and experiementing with infrastrecuture and automation in my homelab.
 
 ### 🌱 What I'm Building My Skills In
@@ -26,7 +29,5 @@ Outside my professional system engineering work, I enjoy building and experiemen
 ![HTML](https://img.shields.io/badge/-HTML-333?style=flat&logo=html)
 ![CSS](https://img.shields.io/badge/-CSS-333?style=flat&logo=CSS)  
 ![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)  
-
 ![Terraform](https://img.shields.io/badge/-Terraform-333?style=flat&logo=terraform)  
-
 ![Docker](https://img.shields.io/badge/-Docker-333?style=flat&logo=docker)
