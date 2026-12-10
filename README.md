@@ -10,7 +10,6 @@ I enjoy understanding how systems work together, improving development workflows
 ### Homelab & Personal Projects
 Outside my professional system engineering work, I enjoy building and experiementing with infrastrecuture and automation in my homelab.
 
-### 🌱 What I'm Building My Skills In
 
 - ⚙️ Managing virtualized infrastructure with Proxmox
 - 🧠 Building segemented networks and firewall policies with OPNsense and managed switching
