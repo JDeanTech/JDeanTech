@@ -11,15 +11,16 @@ I enjoy understanding how systems work together, improving development workflows
 Outside my professional system engineering work, I enjoy building and experiementing with infrastrecuture and automation in my homelab.
 
 - ⚙️ Managing virtualized infrastructure with Proxmox
-- 🧠 Building segemented networks and firewall policies with OPNsense and managed switching
-- ☁️ Maintaining self-hosted storage and services with OpenMediaVault, Docker, and Linux
-- 🎨 Expererimenting with AI-Assisted pull request reviews as an independent technical apprcoval layer
+- 🌐 Building segemented networks and firewall policies with OPNsense and managed switching
+- 🗄️ Maintaining self-hosted storage and services with OpenMediaVault, Docker, and Linux
+- 🤖 Expererimenting with AI-Assisted pull request reviews as an independent technical apprcoval layer
 - 🛠️ Automating Git workflows and establishing repeatable development processes
 
 ### 📂Featured Projects
 
 ✍️ [**My Portfolio Website**](https://gitlab.com/JDeanTech/joshua_portfolio_website.git)
-💻
+💻 [**Developer AI Agent**](https://github.com/JDeanTech/JDeanTech.git)
+💻 [**Homelab Scripts**](https://github.com/JDeanTech/homelab-scripts.git)
 
 
 ## 🧰 Toolbox
