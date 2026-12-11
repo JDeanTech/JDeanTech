@@ -5,7 +5,7 @@
 
 ### About Me
 I'm a Systems Engineer and Tech Lead focused on enterprise web-based applications, systems integration, & engineering processes.
-I enjoy understanding how systems work together, improving development workflows, and building
+I enjoy understanding how systems work together, improving development workflows, and building reliable solutions through automation, infrastructure, and practical engineering.
 
 ### Homelab & Personal Projects
 Outside my professional system engineering work, I enjoy building and experiementing with infrastrecuture and automation in my homelab.
