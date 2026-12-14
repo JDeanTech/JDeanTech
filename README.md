@@ -29,8 +29,8 @@ Outside my professional system engineering work, I enjoy building and experiemen
 ![PowerShell](https://img.shields.io/badge/-PowerShell-333?style=flat&logo=windows)
 ![Bash](https://img.shields.io/badge/Bash-grey?style=plastic&logo=gnubash)
 ![HTML](https://img.shields.io/badge/HTML-grey?style=plastic&logo=html5)
-![CSS](https://img.shields.io/badge/CSS-grey?style=plastic&logo=css)  
-![Python](https://img.shields.io/badge/-Python-333?style=plastic&logo=python)  
+![CSS](https://img.shields.io/badge/CSS-grey?style=plastic&logo=css)
+![Python](https://img.shields.io/badge/-Python-333?style=plastic&logo=python)
 ![Terraform](https://img.shields.io/badge/-Terraform-333?style=plastic&logo=terraform)  
 
 ### DevSecOps & Automation
