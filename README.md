@@ -26,16 +26,16 @@ Outside my professional system engineering work, I enjoy building and experiemen
 ## 🧰 Toolbox
 
 ### Developement & Languages
-![PowerShell](https://img.shields.io/badge/-PowerShell-333?style=flat&logo=windows)
+![PowerShell](https://img.shields.io/badge/PowerShell-grey?style=flat&logo=windows)
 ![Bash](https://img.shields.io/badge/Bash-grey?style=plastic&logo=gnubash)
 ![HTML](https://img.shields.io/badge/HTML-grey?style=plastic&logo=html5)
 ![CSS](https://img.shields.io/badge/CSS-grey?style=plastic&logo=css)
-![Python](https://img.shields.io/badge/-Python-333?style=plastic&logo=python)
-![Terraform](https://img.shields.io/badge/-Terraform-333?style=plastic&logo=terraform)  
+![Python](https://img.shields.io/badge/Python-grey?style=plastic&logo=python)
+![Terraform](https://img.shields.io/badge/Terraform-grey?style=plastic&logo=terraform)  
 
 ### DevSecOps & Automation
-![GitLab CI](https://img.shields.io/badge/-GitLab_CI-333?style=plastic&logo=gitlab)
-![Docker](https://img.shields.io/badge/-Docker-333?style=plastic&logo=docker)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-grey?style=plastic&logo=gitlab)
+![Docker](https://img.shields.io/badge/-Docker-grey?style=plastic&logo=docker)
 ![Github](https://img.shields.io/badge/GitHub-grey?style=plastic&logo=github)
 
 
@@ -46,5 +46,5 @@ Outside my professional system engineering work, I enjoy building and experiemen
 ![RHEL](https://img.shields.io/badge/RHEL-EE0000?style=plastic&logo=redhat&logoColor=white&logoSize=auto)
 ![TrueNAS](https://img.shields.io/badge/TrueNAS-0095D5?style=plastic&logo=truenas&logoColor=white&logoSize=auto)
 ![OpenMediaVault](https://img.shields.io/badge/OpenMediaVault-5DACDF?style=plastic&logo=openmediavault&logoColor=white&logoSize=auto)
-![Windows](https://img.shields.io/badge/-Windows-333?style=flat&logo=windows)
-![AWS](https://img.shields.io/badge/-AWS-333?style=flat&logo=amazonaws)
+![Windows](https://img.shields.io/badge/Windows-grey?style=flat&logo=windows)
+![AWS](https://img.shields.io/badge/-AWS-grey?style=flat&logo=amazonaws)
