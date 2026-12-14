@@ -27,9 +27,9 @@ Outside my professional system engineering work, I enjoy building and experiemen
 
 ### Developement & Languages
 ![PowerShell](https://img.shields.io/badge/-PowerShell-333?style=flat&logo=windows)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=plastic&logo=gnubash)
-![HTML](https://img.shields.io/badge/-HTML-333?style=plastic&logo=html)
-![CSS](https://img.shields.io/badge/-CSS-333?style=plastic&logo=CSS)  
+![Bash](https://img.shields.io/badge/Bash-grey?style=plastic&logo=gnubash)
+![HTML](https://img.shields.io/badge/HTML-grey?style=plastic&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-yellow?style=plastic&logo=css)  
 ![Python](https://img.shields.io/badge/-Python-333?style=plastic&logo=python)  
 ![Terraform](https://img.shields.io/badge/-Terraform-333?style=plastic&logo=terraform)  
 
