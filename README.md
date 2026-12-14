@@ -18,9 +18,9 @@ Outside my professional system engineering work, I enjoy building and experiemen
 
 ### 📂Featured Projects
 
-✍️ [**My Portfolio Website**](https://gitlab.com/JDeanTech/joshua_portfolio_website.git)
+✍️ [**My Portfolio Website (Gitlab)**](https://gitlab.com/JDeanTech/joshua_portfolio_website.git)
 💻 [**Developer AI Agent**](https://github.com/JDeanTech/JDeanTech.git)
-💻 [**Homelab Scripts**](https://github.com/JDeanTech/homelab-scripts.git)
+💻 [**Homelab Scripts (Private Right Now DM for access)**](https://github.com/JDeanTech/homelab-scripts.git)
 
 
 ## 🧰 Toolbox
