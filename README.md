@@ -36,7 +36,7 @@ Outside my professional system engineering work, I enjoy building and experiemen
 ### DevSecOps & Automation
 ![GitLab CI](https://img.shields.io/badge/-GitLab_CI-333?style=plastic&logo=gitlab)
 ![Docker](https://img.shields.io/badge/-Docker-333?style=plastic&logo=docker)
-
+![Github](https://img.shields.io/badge/GitHub-grey?style=plastic&logo=github)
 
 
 ### Infrastructure & Cloud
